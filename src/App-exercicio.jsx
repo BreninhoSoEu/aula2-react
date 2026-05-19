@@ -6,7 +6,7 @@ import CartaoProduto from "./components/CartaoProduto/CartaoProduto"
 const App = () => {
   return (
     <div>
-      <BoasVindas nome="Matheus" />
+      <BoasVindas nome="Eninho" />
       <hr />
       <MensagemSecreta mensagem={true} />
       <hr />
@@ -14,17 +14,17 @@ const App = () => {
       <hr />
       <div className="cartao-pai">
         <CartaoProduto
-          nome="Celular"
+          nome="S26 Ultra"
           preco={2000}
           imagem="../public/celular.jpg"
         />
         <CartaoProduto
-          nome="Notebook"
+          nome="Mackbook"
           preco={4000}
           imagem="../public/notebook.jpg"
         />
         <CartaoProduto
-          nome="Fone de Ouvido"
+          nome="Logitech Fone"
           preco={500}
           imagem="../public/fone-de-ouvido.jpg"
         />

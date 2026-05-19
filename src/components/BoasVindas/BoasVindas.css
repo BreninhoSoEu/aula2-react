@@ -8,8 +8,8 @@
 .titulo{
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 24px;
-    color: blueviolet;
-    background-color: antiquewhite;
+    color: rgb(170, 170, 170);
+    background-color: rgb(0, 0, 0);
     padding: 20px;
     border-radius: 20px;
 }
